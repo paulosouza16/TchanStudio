@@ -70,19 +70,33 @@
     grid.innerHTML = items
       .map(
         (item) => `
-        <article class="client-card">
+        <a
+          href="${escapeHtml(item.instagram)}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="client-card"
+          aria-label="Visitar Instagram de ${escapeHtml(item.name)}"
+        >
           <span class="crosshair ch-tr" aria-hidden="true">+</span>
           <div class="client-card-top">
             <span class="client-index">${escapeHtml(item.index)}</span>
             <span class="client-badge">${escapeHtml(item.type)}</span>
           </div>
+          <div class="client-logo-box">
+            <img
+              src="${escapeHtml(item.logo)}"
+              alt="${escapeHtml(item.name)}"
+              class="client-logo"
+              loading="lazy"
+            />
+          </div>
           <h3 class="client-name">${escapeHtml(item.name)}</h3>
           <p class="client-segment">${escapeHtml(item.segment)}</p>
           <div class="client-scope">
-            <span>${escapeHtml(item.scope)}</span>
-            <span class="client-status">${escapeHtml(item.status)}</span>
+            <span class="client-handle">${escapeHtml(item.handle)}</span>
+            <span class="client-ext" aria-hidden="true">${ICONS.arrowUpRight}</span>
           </div>
-        </article>`
+        </a>`
       )
       .join("");
   }

@@ -42,55 +42,43 @@ window.TCHAN_DATA = {
     }
   ],
 
-  // Substitua aqui pelos nomes reais das marcas e locais enviados pelo cliente
+  // Substitua ou adicione aqui as marcas e locais reais enviados pelo cliente
   clientsAndVenues: [
     {
       index: "01",
-      name: "Festivais & Shows",
+      name: "CTA Escola Técnica",
+      handle: "@cta.oficial",
       type: "Local",
-      status: "Ativo",
-      segment: "Entretenimento ao vivo",
-      scope: "Storymaker, Videomaker & Aftermovie"
+      segment: "Ensino Técnico & Educação",
+      logo: "assets/clients/cta.png",
+      instagram: "https://www.instagram.com/cta.oficial/"
     },
     {
       index: "02",
-      name: "Casas Noturnas & Clubs",
-      type: "Local",
-      status: "Parceiro",
-      segment: "Vida noturna & Cultura",
-      scope: "Cobertura semanal & Reels verticais"
+      name: "Curso em Vídeo",
+      handle: "@cursoemvideo",
+      type: "Marca",
+      segment: "Educação Digital & Tecnologia",
+      logo: "assets/clients/curso-em-video.png",
+      instagram: "https://www.instagram.com/cursoemvideo/"
     },
     {
       index: "03",
-      name: "Gastronomia & Bares",
-      type: "Local",
-      status: "Ativo",
-      segment: "Experiências gastronômicas",
-      scope: "Social Media, Fotografia & Design"
+      name: "Estudonauta",
+      handle: "@estudonauta",
+      type: "Marca",
+      segment: "Plataforma de Cursos & Tech",
+      logo: "assets/clients/estudonauta.png",
+      instagram: "https://www.instagram.com/estudonauta/"
     },
     {
       index: "04",
-      name: "Marcas & Varejo",
+      name: "Hostnet",
+      handle: "@hostnetbr",
       type: "Marca",
-      status: "Ativo",
-      segment: "Moda, Lifestyle & Produto",
-      scope: "Campanhas visuais & Direção de arte"
-    },
-    {
-      index: "05",
-      name: "Eventos Corporativos",
-      type: "Marca",
-      status: "Parceiro",
-      segment: "Negócios & Palestras",
-      scope: "Registro institucional & Entregas rápidas"
-    },
-    {
-      index: "06",
-      name: "Lançamentos & Ativações",
-      type: "Marca",
-      status: "Ativo",
-      segment: "Branding & Experiência",
-      scope: "Key Visual, Cobertura & Social"
+      segment: "Hospedagem, Cloud & Web",
+      logo: "assets/clients/hostnet.png",
+      instagram: "https://www.instagram.com/hostnetbr/"
     }
   ],
 
