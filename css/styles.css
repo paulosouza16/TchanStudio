@@ -5,7 +5,7 @@
   --bg-card-hover: #15151D;
   --border: rgba(255, 255, 255, 0.08);
   --border-strong: rgba(255, 255, 255, 0.16);
-  --accent: #EB1356;
+  --accent: #EE0A57;
   --accent-bright: #FF2E74;
   --accent-glow: rgba(235, 19, 86, 0.22);
   --accent-soft: rgba(235, 19, 86, 0.12);
@@ -283,38 +283,15 @@ footer {
   gap: 11px;
 }
 
-.brand-mark {
-  width: 38px;
-  height: 38px;
-  flex-shrink: 0;
+.brand-logo {
+  height: 44px;
+  width: auto;
+  display: block;
+  object-fit: contain;
 }
 
-.brand-mark-sm {
-  width: 32px;
-  height: 32px;
-}
-
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1;
-}
-
-.brand-word {
-  font-family: var(--font-display);
-  font-size: 1.24rem;
-  font-weight: 700;
-  letter-spacing: -0.04em;
-  color: var(--text);
-}
-
-.brand-sub {
-  font-family: var(--font-mono);
-  font-size: 0.54rem;
-  font-weight: 500;
-  letter-spacing: 0.34em;
-  color: var(--text-muted);
-  margin-top: 3px;
+.brand-logo-sm {
+  height: 36px;
 }
 
 .nav-desktop {
@@ -1464,6 +1441,10 @@ footer {
 }
 
 @media (max-width: 640px) {
+  .brand-logo {
+    height: 36px;
+  }
+
   .container {
     padding: 0 18px;
   }
